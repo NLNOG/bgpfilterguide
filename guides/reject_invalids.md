@@ -16,7 +16,7 @@ A complete filter for any BGP configuration should reject RPKI ROA/ASPA invalid 
 Whether a route is *invalid* or not is determined following [RFC 6811](https://tools.ietf.org/html/rfc6811), [RFC 8893](https://tools.ietf.org/html/rfc8893), and [draft-ietf-sidrops-aspa-verification](https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-verification/).
 
 It is considered *harmful* to manipulate BGP Path Attributes (for example LOCAL_PREF or COMMUNITY) based on the RPKI Origin Validation state.
-Making BGP Path Attributes dependent on RPKI Validation states introduces needless brittleness in the global routing system as explained in this IETF [BCP](https://datatracker.ietf.org/doc/html/draft-ietf-sidrops-avoid-rpki-state-in-bgp).
+Making BGP Path Attributes dependent on RPKI Validation states introduces needless brittleness in the global routing system as explained in this IETF [BCP250](https://www.rfc-editor.org/rfc/rfc10102.html).
 
 Additionally, the use of [RFC 8097](https://tools.ietf.org/html/rfc8097) is STRONGLY ABSOLUTELY NOT RECOMMENDED.
 RFC 8097 has caused issues for multi-vendor network operators.
