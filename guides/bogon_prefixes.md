@@ -878,7 +878,7 @@ add chain="GENERIC_PREFIX_LIST" rule="if ( afi ipv6 && dst==ff00::/8 && dst-len 
 
 ## YAML from Coloclue
 
-Coloclue's network management system [kees](https://github.com/coloclue/kees) considers these the IPv4 and IPv6 Bogons: [yaml file](https://github.com/coloclue/kees/blob/master/vars_example/generic.yml#L178-L340)
+Coloclue's network management system [kees](https://forgejo.coloclue.net/public/kees) considers these the IPv4 and IPv6 Bogons: [yaml file](https://forgejo.coloclue.net/public/kees/src/branch/master/vars_example/generic.yml#L183-L345)
 
 ## Nokia SR OS
 ```
